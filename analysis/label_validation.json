@@ -1,0 +1,379 @@
+{
+ "decision_rule": "labels stand if agreement >= 0.90 and Cohen's kappa >= 0.80 (set before labeling)",
+ "round1": {
+  "n": 50,
+  "reference_labels": "hand_agent_round1",
+  "labels_agent_in_sample": 15,
+  "human_agent_in_sample": 10,
+  "agreement": {
+   "k": 41,
+   "n": 50,
+   "share": 0.82,
+   "wilson_95ci": [
+    0.692,
+    0.9023
+   ]
+  },
+  "cohens_kappa": {
+   "value": 0.5263,
+   "bootstrap_95ci": [
+    0.2291,
+    0.7691
+   ],
+   "bootstrap_reps": 10000,
+   "seed": 221
+  },
+  "confusion": {
+   "both_agent": 8,
+   "both_not": 33,
+   "labels_agent_human_not": 7,
+   "labels_not_human_agent": 2
+  },
+  "disagreements": [
+   {
+    "story_id": 49028601,
+    "stratum": "W_agent_word",
+    "hand_agent_round1": 1,
+    "human_agent": 0,
+    "hard_call": 0
+   },
+   {
+    "story_id": 49084700,
+    "stratum": "A_ai_no_agent_word",
+    "hand_agent_round1": 1,
+    "human_agent": 0,
+    "hard_call": 0
+   },
+   {
+    "story_id": 49109962,
+    "stratum": "A_ai_no_agent_word",
+    "hand_agent_round1": 1,
+    "human_agent": 0,
+    "hard_call": 0
+   },
+   {
+    "story_id": 49280065,
+    "stratum": "A_ai_no_agent_word",
+    "hand_agent_round1": 1,
+    "human_agent": 0,
+    "hard_call": 0
+   },
+   {
+    "story_id": 49347822,
+    "stratum": "A_ai_no_agent_word",
+    "hand_agent_round1": 0,
+    "human_agent": 1,
+    "hard_call": 0
+   },
+   {
+    "story_id": 49575155,
+    "stratum": "A_ai_no_agent_word",
+    "hand_agent_round1": 1,
+    "human_agent": 0,
+    "hard_call": 0
+   },
+   {
+    "story_id": 49823614,
+    "stratum": "A_ai_no_agent_word",
+    "hand_agent_round1": 1,
+    "human_agent": 0,
+    "hard_call": 0
+   },
+   {
+    "story_id": 50027694,
+    "stratum": "W_agent_word",
+    "hand_agent_round1": 1,
+    "human_agent": 0,
+    "hard_call": 0
+   },
+   {
+    "story_id": 50068063,
+    "stratum": "A_ai_no_agent_word",
+    "hand_agent_round1": 0,
+    "human_agent": 1,
+    "hard_call": 0
+   }
+  ],
+  "hard_calls": 1,
+  "rules_vs_human_labels": {
+   "is_agent": {
+    "agree_with_human": 0.9,
+    "tp": 7,
+    "fp": 2,
+    "fn": 3
+   },
+   "is_agent_v1": {
+    "agree_with_human": 0.92,
+    "tp": 6,
+    "fp": 0,
+    "fn": 4
+   },
+   "is_agent_broad": {
+    "agree_with_human": 0.88,
+    "tp": 8,
+    "fp": 4,
+    "fn": 2
+   }
+  },
+  "passed": false,
+  "design": "50 titles, proportional stratified random sample of the 995 (15 agent, 35 not), blind"
+ },
+ "codebook_v2_changes": 11,
+ "codebook_v3_changes": 33,
+ "final_agent_labels_of_995": 266,
+ "round2": {
+  "n": 30,
+  "reference_labels": "hand_agent_v2",
+  "labels_agent_in_sample": 9,
+  "human_agent_in_sample": 5,
+  "agreement": {
+   "k": 26,
+   "n": 30,
+   "share": 0.8667,
+   "wilson_95ci": [
+    0.7032,
+    0.9469
+   ]
+  },
+  "cohens_kappa": {
+   "value": 0.6364,
+   "bootstrap_95ci": [
+    0.2536,
+    0.918
+   ],
+   "bootstrap_reps": 10000,
+   "seed": 221
+  },
+  "confusion": {
+   "both_agent": 5,
+   "both_not": 21,
+   "labels_agent_human_not": 4,
+   "labels_not_human_agent": 0
+  },
+  "disagreements": [
+   {
+    "story_id": 49193595,
+    "stratum": "A_ai_no_agent_word",
+    "hand_agent_v2": 1,
+    "human_agent": 0,
+    "hard_call": 0
+   },
+   {
+    "story_id": 49249069,
+    "stratum": "W_agent_word",
+    "hand_agent_v2": 1,
+    "human_agent": 0,
+    "hard_call": 0
+   },
+   {
+    "story_id": 49459005,
+    "stratum": "A_ai_no_agent_word",
+    "hand_agent_v2": 1,
+    "human_agent": 0,
+    "hard_call": 0
+   },
+   {
+    "story_id": 50078280,
+    "stratum": "W_agent_word",
+    "hand_agent_v2": 1,
+    "human_agent": 0,
+    "hard_call": 0
+   }
+  ],
+  "hard_calls": 0,
+  "rules_vs_human_labels": {
+   "is_agent": {
+    "agree_with_human": 0.9333,
+    "tp": 5,
+    "fp": 2,
+    "fn": 0
+   },
+   "is_agent_v1": {
+    "agree_with_human": 0.9333,
+    "tp": 3,
+    "fp": 0,
+    "fn": 2
+   },
+   "is_agent_broad": {
+    "agree_with_human": 0.9,
+    "tp": 5,
+    "fp": 3,
+    "fn": 0
+   }
+  },
+  "passed": false,
+  "design": "30 new titles, proportional stratified by codebook-v2 label (9 agent, 21 not), blind"
+ },
+ "round3": {
+  "n": 30,
+  "reference_labels": "hand_agent",
+  "labels_agent_in_sample": 8,
+  "human_agent_in_sample": 9,
+  "agreement": {
+   "k": 29,
+   "n": 30,
+   "share": 0.9667,
+   "wilson_95ci": [
+    0.8333,
+    0.9941
+   ]
+  },
+  "cohens_kappa": {
+   "value": 0.918,
+   "bootstrap_95ci": [
+    0.7097,
+    1.0
+   ],
+   "bootstrap_reps": 10000,
+   "seed": 221
+  },
+  "confusion": {
+   "both_agent": 8,
+   "both_not": 21,
+   "labels_agent_human_not": 0,
+   "labels_not_human_agent": 1
+  },
+  "disagreements": [
+   {
+    "story_id": 49643645,
+    "stratum": "A_ai_no_agent_word",
+    "hand_agent": 0,
+    "human_agent": 1,
+    "hard_call": 0
+   }
+  ],
+  "hard_calls": 0,
+  "rules_vs_human_labels": {
+   "is_agent": {
+    "agree_with_human": 0.9667,
+    "tp": 8,
+    "fp": 0,
+    "fn": 1
+   },
+   "is_agent_v1": {
+    "agree_with_human": 0.8667,
+    "tp": 5,
+    "fp": 0,
+    "fn": 4
+   },
+   "is_agent_broad": {
+    "agree_with_human": 1.0,
+    "tp": 9,
+    "fp": 0,
+    "fn": 0
+   }
+  },
+  "passed": true,
+  "design": "final validation: 30 new titles, proportional stratified by final (codebook v3) label (8 agent, 22 not), blind, definition frozen before labeling"
+ },
+ "rule_vs_human_all_rounds": {
+  "n": 110,
+  "reference_labels": "rule",
+  "labels_agent_in_sample": 24,
+  "human_agent_in_sample": 24,
+  "agreement": {
+   "k": 102,
+   "n": 110,
+   "share": 0.9273,
+   "wilson_95ci": [
+    0.863,
+    0.9627
+   ]
+  },
+  "cohens_kappa": {
+   "value": 0.7868,
+   "bootstrap_95ci": [
+    0.6275,
+    0.9162
+   ],
+   "bootstrap_reps": 10000,
+   "seed": 221
+  },
+  "confusion": {
+   "both_agent": 20,
+   "both_not": 82,
+   "labels_agent_human_not": 4,
+   "labels_not_human_agent": 4
+  },
+  "disagreements": [
+   {
+    "story_id": 49028601,
+    "stratum": "W_agent_word",
+    "rule": 1,
+    "human_agent": 0,
+    "hard_call": 0
+   },
+   {
+    "story_id": 49347822,
+    "stratum": "A_ai_no_agent_word",
+    "rule": 0,
+    "human_agent": 1,
+    "hard_call": 0
+   },
+   {
+    "story_id": 50027694,
+    "stratum": "W_agent_word",
+    "rule": 1,
+    "human_agent": 0,
+    "hard_call": 0
+   },
+   {
+    "story_id": 50068063,
+    "stratum": "A_ai_no_agent_word",
+    "rule": 0,
+    "human_agent": 1,
+    "hard_call": 0
+   },
+   {
+    "story_id": 50074904,
+    "stratum": "A_ai_no_agent_word",
+    "rule": 0,
+    "human_agent": 1,
+    "hard_call": 0
+   },
+   {
+    "story_id": 49249069,
+    "stratum": "W_agent_word",
+    "rule": 1,
+    "human_agent": 0,
+    "hard_call": 0
+   },
+   {
+    "story_id": 50078280,
+    "stratum": "W_agent_word",
+    "rule": 1,
+    "human_agent": 0,
+    "hard_call": 0
+   },
+   {
+    "story_id": 49643645,
+    "stratum": "A_ai_no_agent_word",
+    "rule": 0,
+    "human_agent": 1,
+    "hard_call": 0
+   }
+  ],
+  "hard_calls": 1,
+  "rules_vs_human_labels": {
+   "is_agent": {
+    "agree_with_human": 0.9273,
+    "tp": 20,
+    "fp": 4,
+    "fn": 4
+   },
+   "is_agent_v1": {
+    "agree_with_human": 0.9091,
+    "tp": 14,
+    "fp": 0,
+    "fn": 10
+   },
+   "is_agent_broad": {
+    "agree_with_human": 0.9182,
+    "tp": 22,
+    "fp": 7,
+    "fn": 2
+   }
+  },
+  "passed": false
+ }
+}

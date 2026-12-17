@@ -1,0 +1,322 @@
+{
+ "api_count_minus_collected_by_slice": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0,
+  "6": 0,
+  "7": 0,
+  "8": 0,
+  "9": 0,
+  "10": 0,
+  "11": 0,
+  "12": 0,
+  "13": 0,
+  "14": 0,
+  "15": 0,
+  "16": 0,
+  "17": 0,
+  "18": 0,
+  "19": 0,
+  "20": 0,
+  "21": 0,
+  "22": 0,
+  "23": 0,
+  "24": 0,
+  "25": 0,
+  "26": 0,
+  "27": 0,
+  "28": 0,
+  "29": 0,
+  "30": 0
+ },
+ "api_count_total": 89582,
+ "collection": {
+  "count_files": 30,
+  "issues": [],
+  "n_requests": 390,
+  "requests_non_200": 0,
+  "retries": 0,
+  "run_finished": "2026-12-08T07:26:31.783Z",
+  "run_started": "2026-12-08T07:18:51.477Z",
+  "status": "complete",
+  "window_files": 360,
+  "window_splits": 0
+ },
+ "consistency": {
+  "agent_word_but_v1_negative": 3092,
+  "agent_word_but_v2_negative": 27,
+  "ask_hn_tag_without_ask_prefix": 1396,
+  "ask_prefix_without_ask_hn_tag": 16,
+  "hard_block_phrase": 10,
+  "show_hn_tag_vs_title_prefix_disagree": 2,
+  "title_changed_by_nfkc": 114,
+  "title_ends_with_ellipsis": 7,
+  "title_exactly_80_chars": 2313,
+  "title_extra_whitespace": 9,
+  "title_html_entities": 1,
+  "title_non_ascii": 12188,
+  "title_non_latin_script": 92,
+  "title_over_80_chars": 237
+ },
+ "created_at_vs_created_at_i_mismatch": 0,
+ "exact_duplicate_hits": 0,
+ "hits_total": 89582,
+ "outside_window": 0,
+ "population": {
+  "agent": 5728,
+  "agent_broad": 6924,
+  "agent_by_top10_authors": 263,
+  "agent_v1": 2663,
+  "agent_word": 5755,
+  "ai": 23046,
+  "distinct_authors": 30064,
+  "distinct_domains": 29521,
+  "engagement_by_group": {
+   "agent": {
+    "link_n": 3928,
+    "link_share_points_ge_10": 0.0855,
+    "median_points": 2,
+    "n": 5728,
+    "share_any_comment": 0.3064,
+    "share_github": 0.2746,
+    "share_points_ge_10": 0.0855,
+    "share_points_ge_100": 0.0189,
+    "share_show_hn": 0.2816,
+    "show_hn_n": 1613,
+    "show_hn_share_points_ge_10": 0.0831
+   },
+   "non_ai": {
+    "link_n": 56840,
+    "link_share_points_ge_10": 0.1688,
+    "median_points": 3,
+    "n": 66536,
+    "share_any_comment": 0.3805,
+    "share_github": 0.0852,
+    "share_points_ge_10": 0.1582,
+    "share_points_ge_100": 0.0462,
+    "share_show_hn": 0.1156,
+    "show_hn_n": 7694,
+    "show_hn_share_points_ge_10": 0.0863
+   },
+   "other_ai": {
+    "link_n": 14316,
+    "link_share_points_ge_10": 0.1514,
+    "median_points": 3,
+    "n": 17318,
+    "share_any_comment": 0.4104,
+    "share_github": 0.1019,
+    "share_points_ge_10": 0.1398,
+    "share_points_ge_100": 0.0377,
+    "share_show_hn": 0.1242,
+    "show_hn_n": 2151,
+    "show_hn_share_points_ge_10": 0.0725
+   }
+  },
+  "missing": {
+   "collected_at": 0,
+   "num_comments": 0,
+   "points": 0,
+   "url": 3291,
+   "url_by_type": {
+    "ask_hn": 1597,
+    "launch_hn": 8,
+    "show_hn": 290,
+    "text": 1396
+   }
+  },
+  "n": 89582,
+  "points_zero_or_one": 19868,
+  "reposts": 9495,
+  "top10_authors_share": 0.0822,
+  "top1_author_share": 0.0147,
+  "top_domains": [
+   [
+    "github.com",
+    9004
+   ],
+   [
+    "youtube.com",
+    2636
+   ],
+   [
+    "twitter.com",
+    1547
+   ],
+   [
+    "arxiv.org",
+    1099
+   ],
+   [
+    "en.wikipedia.org",
+    1098
+   ],
+   [
+    "nytimes.com",
+    1047
+   ],
+   [
+    "theguardian.com",
+    886
+   ],
+   [
+    "reuters.com",
+    771
+   ],
+   [
+    "wsj.com",
+    692
+   ],
+   [
+    "medium.com",
+    681
+   ]
+  ],
+  "types": {
+   "ask_hn": 1613,
+   "launch_hn": 31,
+   "link": 75084,
+   "show_hn": 11458,
+   "text": 1396
+  }
+ },
+ "raw_field_missing_unique_stories": {
+  "story_text": 81943,
+  "url": 3291
+ },
+ "raw_key_presence": {
+  "_highlightResult": 89582,
+  "_tags": 89582,
+  "author": 89582,
+  "children": 44086,
+  "created_at": 89582,
+  "created_at_i": 89582,
+  "num_comments": 89582,
+  "objectID": 89582,
+  "points": 89582,
+  "story_id": 89582,
+  "story_text": 7639,
+  "title": 89582,
+  "updated_at": 89582,
+  "url": 86291
+ },
+ "repost_groups": 7092,
+ "sample": {
+  "agent": 210,
+  "agent_broad": 261,
+  "agent_by_top10_authors": 12,
+  "agent_v1": 102,
+  "agent_word": 210,
+  "ai": 793,
+  "distinct_authors": 2080,
+  "distinct_domains": 1728,
+  "engagement_by_group": {
+   "agent": {
+    "link_n": 159,
+    "link_share_points_ge_10": 0.0881,
+    "median_points": 2,
+    "n": 210,
+    "share_any_comment": 0.3238,
+    "share_github": 0.2476,
+    "share_points_ge_10": 0.0857,
+    "share_points_ge_100": 0.0238,
+    "share_show_hn": 0.219,
+    "show_hn_n": 46,
+    "show_hn_share_points_ge_10": 0.087
+   },
+   "non_ai": {
+    "link_n": 1874,
+    "link_share_points_ge_10": 0.1633,
+    "median_points": 3,
+    "n": 2207,
+    "share_any_comment": 0.3874,
+    "share_github": 0.0924,
+    "share_points_ge_10": 0.1477,
+    "share_points_ge_100": 0.0485,
+    "share_show_hn": 0.1151,
+    "show_hn_n": 254,
+    "show_hn_share_points_ge_10": 0.0512
+   },
+   "other_ai": {
+    "link_n": 461,
+    "link_share_points_ge_10": 0.1388,
+    "median_points": 2,
+    "n": 583,
+    "share_any_comment": 0.3997,
+    "share_github": 0.1115,
+    "share_points_ge_10": 0.1235,
+    "share_points_ge_100": 0.0326,
+    "share_show_hn": 0.1492,
+    "show_hn_n": 87,
+    "show_hn_share_points_ge_10": 0.0575
+   }
+  },
+  "missing": {
+   "collected_at": 0,
+   "num_comments": 0,
+   "points": 0,
+   "url": 127,
+   "url_by_type": {
+    "ask_hn": 76,
+    "show_hn": 8,
+    "text": 43
+   }
+  },
+  "n": 3000,
+  "points_zero_or_one": 646,
+  "reposts": 337,
+  "top10_authors_share": 0.086,
+  "top1_author_share": 0.0137,
+  "top_domains": [
+   [
+    "github.com",
+    321
+   ],
+   [
+    "youtube.com",
+    86
+   ],
+   [
+    "twitter.com",
+    46
+   ],
+   [
+    "arxiv.org",
+    42
+   ],
+   [
+    "en.wikipedia.org",
+    42
+   ],
+   [
+    "nytimes.com",
+    36
+   ],
+   [
+    "reuters.com",
+    28
+   ],
+   [
+    "medium.com",
+    26
+   ],
+   [
+    "wsj.com",
+    25
+   ],
+   [
+    "arstechnica.com",
+    19
+   ]
+  ],
+  "types": {
+   "ask_hn": 76,
+   "link": 2494,
+   "show_hn": 387,
+   "text": 43
+  }
+ },
+ "slice_mismatch_file_vs_timestamp": 0,
+ "unique_stories": 89582
+}
