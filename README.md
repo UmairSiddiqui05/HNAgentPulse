@@ -1,4 +1,4 @@
-# Are AI Agents Taking Over Hacker News?
+# HNAgentPulse: Are AI Agents Taking Over Hacker News?
 
 A reproducible data pipeline that collects **every Hacker News story posted over 90 days** (July 18 – October 15, 2026; 89,582 stories), labels which ones are about AI agents, audits data quality, and tests two questions:
 
